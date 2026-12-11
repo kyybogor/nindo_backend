@@ -1,0 +1,50 @@
+Not Found: /nindo-app/
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: line 8: cd: /home/u5141447/virtualenv/nindo-app/3.10: No such file or directory
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: line 9: /home/u5141447/virtualenv/nindo-app/3.10/bin/set_env_vars.py: No such file or directory
+Python path configuration:
+  PYTHONHOME = '/home/u5141447/virtualenv/nindo-app/3.10'
+  PYTHONPATH = '.:/home/u5141447/nindo-app/'
+  program name = '/home/u5141447/virtualenv/nindo-app/3.13/bin/python'
+  isolated = 0
+  environment = 1
+  user site = 1
+  safe_path = 0
+  import site = 1
+  is in build tree = 0
+  stdlib dir = '/home/u5141447/virtualenv/nindo-app/3.10/lib64/python3.13'
+  sys.path[0] = (not set)
+  sys._base_executable = '/home/u5141447/virtualenv/nindo-app/3.13/bin/python'
+  sys.base_prefix = '/home/u5141447/virtualenv/nindo-app/3.10'
+  sys.base_exec_prefix = '/home/u5141447/virtualenv/nindo-app/3.10'
+  sys.platlibdir = 'lib64'
+  sys.executable = '/home/u5141447/virtualenv/nindo-app/3.13/bin/python'
+  sys.prefix = '/home/u5141447/virtualenv/nindo-app/3.10'
+  sys.exec_prefix = '/home/u5141447/virtualenv/nindo-app/3.10'
+  sys.path = [
+    '/home/u5141447/nindo-app',
+    '/home/u5141447/nindo-app',
+    '/home/u5141447/virtualenv/nindo-app/3.10/lib64/python313.zip',
+    '/home/u5141447/virtualenv/nindo-app/3.10/lib64/python3.13',
+    '/home/u5141447/virtualenv/nindo-app/3.10/lib64/python3.13/lib-dynload',
+  ]
+Fatal Python error: Failed to import encodings module
+Python runtime state: core initialized
+ModuleNotFoundError: No module named 'encodings'
+
+Current thread 0x00007ff382b42740 (most recent call first):
+  <no Python frame>
+Not Found: /nindo-app/static/rest_framework/css/bootstrap.min.css
+Not Found: /nindo-app/api/test/
+Not Found: /nindo-app/api/test/bank
+Not Found: /nindo-app/api/test/bank
+Not Found: /nindo-app/static/rest_framework/css/prettify.css
+Not Found: /nindo-app/static/rest_framework/js/csrf.js
+Not Found: /nindo-app/static/rest_framework/js/jquery-3.7.1.min.js
+Not Found: /nindo-app/static/rest_framework/js/bootstrap.min.js
+Not Found: /nindo-app/static/rest_framework/js/ajax-form.js
+Not Found: /nindo-app/static/rest_framework/js/default.js
+Not Found: /nindo-app/static/rest_framework/css/bootstrap.min.css
+Not Found: /nindo-app/static/rest_framework/css/default.css
+Not Found: /nindo-app/static/rest_framework/css/bootstrap-tweaks.css
+Not Found: /nindo-app/static/rest_framework/js/prettify-min.js
+Not Found: /nindo-app/static/rest_framework/js/load-ajax-form.js
