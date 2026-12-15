@@ -1,5 +1,8 @@
 ## Instalasi & Menjalankan Backend
 
+### Prasyarat
+- **Python 3.13** (disarankan `3.13.15`)
+
 1. **Clone repository**
    ```bash
    git clone https://github.com/kyybogor/nindo_backend.git
